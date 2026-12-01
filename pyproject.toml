@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cig-alert"
+version = "1.0.0"
+description = "Zero-config peer-to-peer emergency alerts over the local network"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "cig-alert" }]
+keywords = ["p2p", "network", "alert", "lan", "udp"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Operating System :: POSIX :: Linux",
+    "Environment :: X11 Applications",
+    "Topic :: Communications",
+]
+
+[project.scripts]
+cig-alert = "cig_alert.main:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["cig_alert*"]
