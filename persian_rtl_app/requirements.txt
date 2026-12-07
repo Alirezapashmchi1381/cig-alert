@@ -1,0 +1,4 @@
+arabic-reshaper>=3.0.0
+python-bidi>=0.4.2
+# Optional: used as a secondary font-loading path on Linux/macOS
+# pyglet>=2.0

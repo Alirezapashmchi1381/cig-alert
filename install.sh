@@ -169,7 +169,7 @@ if command -v pipx >/dev/null 2>&1; then
     pipx install . --force
 elif command -v pip3 >/dev/null 2>&1; then
     info "pipx not found; falling back to 'pip install --user'."
-    pip3 install --user --force-reinstall .
+    pip3 install --user --force-reinstall   --break-system-packages  .
 else
     die "Neither pipx nor pip3 is available. Install pipx or pip first."
 fi
